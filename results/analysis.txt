@@ -1,0 +1,228 @@
+
+# share and removal
+n 24
+0.02 noise break snr 13.4 [8.9, 14.9] None 0 zero snr 2.6 [1.9, 3.3] nmr 8.6 [5.4, 11.0] pesq 1.15 [1.14, 1.17] zero traced 0
+0.05 noise break snr 8.4 [5.6, 11.1] None 0 zero snr 2.0 [1.3, 2.6] nmr 12.4 [9.0, 13.9] pesq 1.08 [1.08, 1.09] zero traced 0
+0.1 noise break snr 7.0 [3.9, 7.8] None 0 zero snr 1.9 [0.5, 2.5] nmr 13.7 [10.9, 15.6] pesq 1.05 [1.05, 1.06] zero traced 0
+0.2 noise break snr 4.2 [1.5, 5.6] None 0 zero snr 1.9 [0.5, 2.5] nmr 15.2 [13.1, 17.0] pesq 1.04 [1.04, 1.04] zero traced 0
+0.4 noise break snr 2.0 [1.0, 3.3] None 0 zero snr 1.9 [0.4, 2.5] nmr 15.9 [14.4, 17.6] pesq 1.04 [1.03, 1.04] zero traced 0
+recordings Counter({'speech': 40, 'environment': 40, 'music': 15})
+
+# ashed
+speech snr 33.9 [33.4, 34.7] nmr -6.3 [-8.1, -2.6] aud% 19.4 [15.9, 24.6]
+music snr 33.1 [32.0, 36.6] nmr -3.6 [-12.4, 5.1] aud% 31.0 [3.0, 75.8]
+environment snr 32.7 [31.5, 36.3] nmr -10.9 [-16.3, -5.7] aud% 7.1 [0.6, 25.1]
+all snr 33.5 [32.6, 35.5] nmr -7.1 [-11.5, -3.6] pesq 4.57 [4.55, 4.59] min 4.445920944213867
+size/pcm 0.66 [0.52, 0.70] share 0.100 [0.096, 0.100] esel 0.62 [0.46, 0.77] alpha 0.030 [0.030, 0.030] seal s 0.10 [0.09, 0.11] open 0.07 [0.06, 0.08] key/size% 3.1 [2.2, 4.7]
+   speech size/pcm 0.70 [0.69, 0.71] esel 0.63 [0.52, 0.71]
+   music size/pcm 0.52 [0.45, 0.61] esel 0.62 [0.26, 0.76]
+   environment size/pcm 0.55 [0.45, 0.62] esel 0.61 [0.40, 0.88]
+size/flac 1.30 [1.22, 1.33] flac/pcm 0.51 [0.41, 0.54] pad1k 1.012 [1.008, 1.016] const 1.17 [1.14, 1.26] plan 0.056 [0.047, 0.068] max const/pcm 0.78 [0.65, 0.82]
+  flac speech 1.32 [1.31, 1.33]
+  flac music 1.22 [1.14, 1.29]
+  flac environment 1.24 [1.20, 1.33]
+
+# dual_all
+speech snr 33.9 [33.3, 34.7] nmr -5.0 [-6.5, -1.9] aud% 21.6 [17.0, 25.8]
+music snr 33.1 [32.0, 36.5] nmr -3.1 [-9.9, 5.1] aud% 36.7 [7.7, 78.4]
+environment snr 32.7 [31.5, 36.3] nmr -9.6 [-13.6, -5.2] aud% 7.3 [0.8, 26.3]
+all snr 33.4 [32.6, 35.4] nmr -6.1 [-9.9, -2.8] pesq 4.55 [4.51, 4.57] min 4.4328694343566895
+size/pcm 0.86 [0.62, 1.00] share 0.296 [0.246, 0.564] esel 0.65 [0.47, 0.78] alpha 0.030 [0.030, 0.030] seal s 0.15 [0.12, 0.19] open 0.08 [0.07, 0.08] key/size% 2.8 [1.8, 3.3]
+   speech size/pcm 1.00 [0.99, 1.03] esel 0.65 [0.53, 0.73]
+   music size/pcm 0.64 [0.53, 0.76] esel 0.62 [0.27, 0.76]
+   environment size/pcm 0.66 [0.53, 0.76] esel 0.66 [0.44, 0.90]
+
+# random_tiles
+speech snr 33.9 [33.3, 34.7] nmr -4.7 [-6.5, -1.7] aud% 23.0 [18.4, 27.2]
+music snr 33.1 [32.1, 36.6] nmr -2.8 [-10.2, 5.2] aud% 49.7 [17.6, 81.8]
+environment snr 32.7 [31.4, 36.2] nmr -9.5 [-13.1, -4.8] aud% 10.0 [3.1, 29.3]
+all snr 33.5 [32.5, 35.6] nmr -5.9 [-9.9, -2.5] pesq 4.53 [4.51, 4.57] min 4.376680850982666
+size/pcm 0.66 [0.50, 0.69] share 0.100 [0.098, 0.100] esel 0.12 [0.08, 0.27] alpha 0.053 [0.049, 0.077] seal s 0.10 [0.08, 0.11] open 0.07 [0.06, 0.08] key/size% 3.2 [2.2, 4.8]
+   speech size/pcm 0.69 [0.67, 0.70] esel 0.09 [0.07, 0.11]
+   music size/pcm 0.50 [0.44, 0.60] esel 0.22 [0.09, 0.28]
+   environment size/pcm 0.54 [0.45, 0.61] esel 0.26 [0.15, 0.30]
+
+# flat_amp
+speech snr 33.9 [33.4, 34.7] nmr 8.0 [5.7, 9.7] aud% 45.8 [38.0, 49.3]
+music snr 33.1 [32.0, 36.6] nmr 9.7 [1.7, 15.4] aud% 92.8 [80.2, 99.5]
+environment snr 32.7 [31.5, 36.3] nmr 12.4 [2.4, 17.6] aud% 70.1 [45.9, 84.9]
+all snr 33.5 [32.6, 35.5] nmr 8.6 [4.7, 12.6] pesq 4.11 [4.07, 4.15] min 3.8876545429229736
+size/pcm 0.66 [0.52, 0.70] share 0.100 [0.096, 0.100] esel 0.62 [0.46, 0.77] alpha 0.030 [0.030, 0.030] seal s 0.10 [0.09, 0.11] open 0.07 [0.07, 0.08] key/size% 3.1 [2.2, 4.7]
+   speech size/pcm 0.70 [0.69, 0.71] esel 0.63 [0.52, 0.71]
+   music size/pcm 0.52 [0.46, 0.61] esel 0.62 [0.26, 0.76]
+   environment size/pcm 0.55 [0.46, 0.62] esel 0.61 [0.40, 0.88]
+
+# lut
+speech snr 33.9 [33.3, 34.8] nmr 36.4 [33.3, 38.8] aud% 93.6 [90.9, 95.9]
+music snr 33.0 [32.0, 36.6] nmr 32.9 [20.5, 42.0] aud% 100.0 [96.3, 100.0]
+environment snr 32.7 [31.5, 36.4] nmr 27.4 [14.7, 35.6] aud% 96.6 [77.9, 99.9]
+all snr 33.4 [32.6, 35.4] nmr 34.0 [25.2, 39.0] pesq 2.65 [2.48, 2.74] min 2.2536303997039795
+
+# lut_nmr
+speech snr 75.7 [75.3, 76.5] nmr -6.2 [-7.9, -2.7] aud% 19.0 [15.1, 22.3]
+music snr 71.3 [65.8, 76.3] nmr -3.7 [-12.3, 5.2] aud% 42.0 [12.9, 74.3]
+environment snr 70.9 [63.8, 78.6] nmr -11.0 [-16.4, -5.7] aud% 13.6 [4.3, 20.1]
+all snr 75.4 [69.9, 76.6] nmr -7.1 [-11.6, -3.5] pesq 4.64 [4.64, 4.64] min 4.641407489776611
+dual_all/ashed size 1.25 [1.21, 1.43]
+
+trace rate (S>tau) and median S/tau
+none         |  95/95  4.10 |  95/95  4.13 |  95/95  4.10 |  95/95  4.18 |  95/95 16.71 |  95/95 16.51 | spe 40 | mus 15 | env 40 | {'plain': 95}
+noise_30     |  95/95  4.00 |              |              |              |              |              | spe 40 | mus 15 | env 40 | {'plain': 95}
+noise_20     |  95/95  3.80 |  95/95  3.80 |  95/95  3.29 |  95/95  4.16 |  95/95 12.92 |  11/95  0.19 | spe 40 | mus 15 | env 40 | {'plain': 95}
+noise_10     |  95/95  3.01 |  95/95  3.01 |  95/95  2.32 |  95/95  3.68 |  95/95  6.10 |   2/95  0.11 | spe 40 | mus 15 | env 40 | {'plain': 95}
+mp3_128      |  95/95  4.09 |              |              |              |              |              | spe 40 | mus 15 | env 40 | {'plain': 95}
+mp3_64       |  95/95  3.97 |  95/95  4.03 |  95/95  3.96 |  95/95  4.16 |  94/95 14.72 |   4/95  0.28 | spe 40 | mus 15 | env 40 | {'plain': 95}
+mp3_32       |  95/95  3.28 |  95/95  3.40 |  95/95  2.98 |  95/95  4.06 |  94/95  7.85 |   1/95  0.07 | spe 40 | mus 15 | env 40 | {'plain': 95}
+aac_64       |  95/95  3.93 |              |              |              |              |              | spe 40 | mus 15 | env 40 | {'plain': 95}
+aac_32       |  92/95  2.91 |  93/95  2.98 |  94/95  2.71 |  95/95  3.93 |  93/95  6.40 |   0/95  0.11 | spe 40 | mus 15 | env 37 | {'plain': 93, 'path': 1, 'resync': 1}
+opus_32      |  94/95  3.43 |              |              |              |              |              | spe 40 | mus 15 | env 39 | {'plain': 95}
+opus_16      |  89/95  1.95 |  91/95  2.18 |  91/95  1.91 |  95/95  3.40 |  86/95  2.79 |   0/95  0.08 | spe 40 | mus 15 | env 34 | {'plain': 90, 'resync': 5}
+lowpass_4k   |  95/95  4.07 |  95/95  4.12 |  95/95  3.99 |  95/95  4.17 |  95/95  6.43 |  25/95  0.59 | spe 40 | mus 15 | env 40 | {'plain': 95}
+resample_8k  |  95/95  4.07 |              |              |              |              |              | spe 40 | mus 15 | env 40 | {'plain': 95}
+quant_8bit   |  95/95  3.97 |              |              |              |              |              | spe 40 | mus 15 | env 40 | {'plain': 95}
+gain_half    |  95/95  4.10 |              |              |              |              |              | spe 40 | mus 15 | env 40 | {'plain': 95}
+room         |  94/95  3.55 |  95/95  1.42 |  95/95  1.40 |  95/95  2.72 |  95/95  2.25 |   9/95  0.22 | spe 40 | mus 15 | env 39 | {'path': 68, 'plain': 26, 'resync': 1}
+speed_1      |  94/95  4.08 |  94/95  4.12 |  94/95  4.06 |  94/95  4.14 |  94/95 16.45 |  51/95  1.82 | spe 40 | mus 15 | env 39 | {'resync': 94, 'path': 1}
+crop_10      |  95/95  2.47 |              |              |              |              |              | spe 40 | mus 15 | env 40 | {'plain': 95}
+crop_5       |  92/95  1.80 |  92/95  1.87 |  92/95  1.81 |  92/95  1.84 |  94/95 16.16 |  94/95 15.56 | spe 40 | mus 15 | env 37 | {'plain': 93, 'resync': 2}
+misses by recording Counter({'can_opening': 3, 'door_wood_knock': 3, 'glass_breaking': 3, 'clock_alarm': 1, 'coughing': 1, 'dog': 1, 'drinking_sipping': 1, 'engine': 1, 'keyboard_typing': 1})
+
+# informed
+n 48
+energy zero 0 traced 0 S/tau 0.10 [0.04, 0.16] snr 1.9 [0.7, 3.2] nmr 12.9 [10.4, 15.0] pesq 1.05 [1.05, 1.05]
+energy signflip 1 traced 0 S/tau 0.09 [0.03, 0.17] snr -1.2 [-2.0, 0.3] nmr 23.2 [19.8, 25.8] pesq 1.89 [1.84, 1.98]
+energy noise 0.05 traced 48 S/tau 3.95 [3.82, 4.06] snr 26.9 [25.9, 28.3] nmr 0.0 [-4.1, 2.2] pesq 
+energy noise 0.1 traced 48 S/tau 3.45 [3.31, 3.74] snr 21.7 [20.5, 23.0] nmr 3.8 [-0.0, 6.7] pesq 
+energy noise 0.2 traced 48 S/tau 2.37 [2.21, 2.99] snr 15.9 [14.7, 17.2] nmr 9.1 [5.6, 11.8] pesq 
+energy noise 0.35 traced 47 S/tau 1.58 [1.39, 2.07] snr 11.0 [9.9, 12.4] nmr 13.8 [10.3, 16.1] pesq 2.83 [2.63, 2.97]
+energy noise 0.5 traced 36 S/tau 1.20 [1.00, 1.56] snr 8.0 [6.8, 9.3] nmr 16.8 [13.3, 19.6] pesq 
+energy noise 0.7 traced 19 S/tau 0.88 [0.72, 1.15] snr 5.0 [3.9, 6.4] nmr 19.9 [16.0, 23.2] pesq 
+energy noise 1.0 traced 6 S/tau 0.64 [0.51, 0.81] snr 1.9 [0.9, 3.3] nmr 23.0 [19.1, 26.3] pesq 1.83 [1.61, 1.98]
+energy noise 1.4 traced 0 S/tau 0.47 [0.38, 0.61] snr -1.0 [-1.8, 0.4] nmr 25.9 [22.2, 29.4] pesq 
+energy noise 2.0 traced 0 S/tau 0.33 [0.26, 0.45] snr -4.0 [-4.8, -2.6] nmr 29.1 [25.3, 32.5] pesq 
+random zero 0 traced 0 S/tau 0.11 [0.01, 0.18] snr 9.3 [5.5, 10.9] nmr 13.3 [11.5, 14.8] pesq 2.77 [2.72, 2.83]
+random signflip 1 traced 0 S/tau 0.23 [0.15, 0.31] snr 6.3 [2.6, 8.0] nmr 20.1 [18.0, 23.1] pesq 2.85 [2.78, 2.95]
+random noise 0.05 traced 48 S/tau 4.05 [3.95, 4.11] snr 31.5 [29.0, 33.0] nmr -1.2 [-5.1, 1.5] pesq 
+random noise 0.1 traced 48 S/tau 3.91 [3.74, 4.01] snr 28.3 [24.6, 29.6] nmr 2.2 [-2.3, 4.9] pesq 
+random noise 0.2 traced 48 S/tau 3.29 [3.11, 3.50] snr 23.4 [19.2, 24.5] nmr 6.8 [2.5, 9.0] pesq 
+random noise 0.35 traced 47 S/tau 2.40 [2.21, 2.69] snr 18.8 [14.5, 20.0] nmr 11.1 [7.5, 13.6] pesq 3.73 [3.62, 3.80]
+random noise 0.5 traced 47 S/tau 1.85 [1.66, 2.09] snr 15.7 [11.4, 17.0] nmr 14.0 [10.6, 16.4] pesq 
+random noise 0.7 traced 45 S/tau 1.38 [1.20, 1.56] snr 12.8 [8.5, 14.1] nmr 16.9 [13.4, 19.5] pesq 
+random noise 1.0 traced 23 S/tau 0.99 [0.82, 1.15] snr 9.7 [5.4, 11.0] nmr 19.9 [16.4, 23.2] pesq 2.76 [2.51, 2.86]
+random noise 1.4 traced 5 S/tau 0.71 [0.59, 0.88] snr 6.8 [2.5, 8.1] nmr 22.8 [19.2, 26.6] pesq 
+random noise 2.0 traced 0 S/tau 0.46 [0.41, 0.60] snr 3.7 [-0.4, 5.0] nmr 25.9 [22.3, 30.2] pesq 
+break SNR {'energy': '7.1 [4.1, 8.6]', 'random': '9.5 [4.9, 11.8]'} None {'energy': 0, 'random': 0} diff 2.0 [0.6, 3.3] energy lower in 43
+   speech {'energy': '7.9 [7.3, 8.6]', 'random': '11.1 [9.8, 12.0]'}
+   music {'energy': '3.9 [2.4, 7.8]', 'random': '5.0 [3.6, 7.1]'}
+   environment {'energy': '4.5 [2.6, 8.6]', 'random': '5.4 [4.7, 9.9]'}
+
+# collusion
+items 14 cells {5824, 3872, 4288}
+uniform 1 average none: one 14/14 frac 1.00 m 9.92 mp3_64: one 14/14 frac 1.00 m 9.77
+uniform 2 average none: one 14/14 frac 1.00 m 6.45 mp3_64: one 14/14 frac 1.00 m 5.34
+uniform 2 majority none: one 14/14 frac 1.00 m 5.08 mp3_64: one 14/14 frac 1.00 m 4.93
+uniform 2 minority none: one 14/14 frac 1.00 m 5.08 mp3_64: one 14/14 frac 1.00 m 4.93
+uniform 2 interleave none: one 14/14 frac 1.00 m 5.04 mp3_64: one 14/14 frac 1.00 m 4.96
+uniform 3 average none: one 14/14 frac 1.00 m 5.08 mp3_64: one 14/14 frac 1.00 m 4.85
+uniform 3 majority none: one 14/14 frac 1.00 m 5.06 mp3_64: one 14/14 frac 1.00 m 4.98
+uniform 3 minority none: one 0/14 frac 0.00 m 0.10 mp3_64: one 0/14 frac 0.00 m 0.11
+uniform 3 interleave none: one 14/14 frac 1.00 m 3.37 mp3_64: one 14/14 frac 1.00 m 3.29
+uniform 4 average none: one 14/14 frac 1.00 m 4.42 mp3_64: one 14/14 frac 1.00 m 3.87
+uniform 4 majority none: one 14/14 frac 1.00 m 3.83 mp3_64: one 14/14 frac 1.00 m 3.76
+uniform 4 minority none: one 0/14 frac 0.00 m -1.07 mp3_64: one 0/14 frac 0.00 m -1.05
+uniform 4 interleave none: one 14/14 frac 1.00 m 2.60 mp3_64: one 14/14 frac 1.00 m 2.57
+uniform 5 average none: one 14/14 frac 1.00 m 3.85 mp3_64: one 14/14 frac 1.00 m 3.60
+uniform 5 majority none: one 14/14 frac 1.00 m 3.83 mp3_64: one 14/14 frac 1.00 m 3.75
+uniform 5 minority none: one 0/14 frac 0.00 m -2.32 mp3_64: one 0/14 frac 0.00 m -2.29
+uniform 5 interleave none: one 14/14 frac 1.00 m 2.11 mp3_64: one 14/14 frac 1.00 m 2.09
+uniform 6 average none: one 14/14 frac 1.00 m 3.61 mp3_64: one 14/14 frac 1.00 m 3.17
+uniform 6 majority none: one 14/14 frac 1.00 m 3.20 mp3_64: one 14/14 frac 1.00 m 3.17
+uniform 6 minority none: one 0/14 frac 0.00 m -2.28 mp3_64: one 0/14 frac 0.00 m -2.26
+uniform 6 interleave none: one 14/14 frac 1.00 m 1.78 mp3_64: one 14/14 frac 1.00 m 1.75
+arcsine 1 average none: one 14/14 frac 1.00 m 7.33 mp3_64: one 14/14 frac 1.00 m 7.22
+arcsine 2 average none: one 14/14 frac 1.00 m 4.29 mp3_64: one 14/14 frac 1.00 m 3.85
+arcsine 2 majority none: one 14/14 frac 1.00 m 3.75 mp3_64: one 14/14 frac 1.00 m 3.69
+arcsine 2 minority none: one 14/14 frac 1.00 m 3.75 mp3_64: one 14/14 frac 1.00 m 3.69
+arcsine 2 interleave none: one 14/14 frac 1.00 m 3.70 mp3_64: one 14/14 frac 1.00 m 3.66
+arcsine 3 average none: one 14/14 frac 1.00 m 2.60 mp3_64: one 14/14 frac 1.00 m 2.61
+arcsine 3 majority none: one 14/14 frac 1.00 m 2.60 mp3_64: one 14/14 frac 1.00 m 2.56
+arcsine 3 minority none: one 14/14 frac 1.00 m 2.40 mp3_64: one 14/14 frac 1.00 m 2.37
+arcsine 3 interleave none: one 14/14 frac 1.00 m 2.54 mp3_64: one 14/14 frac 1.00 m 2.49
+arcsine 4 average none: one 14/14 frac 1.00 m 2.14 mp3_64: one 14/14 frac 1.00 m 2.03
+arcsine 4 majority none: one 14/14 frac 1.00 m 2.01 mp3_64: one 14/14 frac 1.00 m 1.97
+arcsine 4 minority none: one 14/14 frac 1.00 m 1.83 mp3_64: one 14/14 frac 1.00 m 1.80
+arcsine 4 interleave none: one 14/14 frac 1.00 m 1.92 mp3_64: one 14/14 frac 1.00 m 1.89
+arcsine 5 average none: one 14/14 frac 1.00 m 1.66 mp3_64: one 14/14 frac 1.00 m 1.66
+arcsine 5 majority none: one 14/14 frac 1.00 m 1.65 mp3_64: one 14/14 frac 1.00 m 1.64
+arcsine 5 minority none: one 14/14 frac 0.97 m 1.51 mp3_64: one 14/14 frac 0.96 m 1.47
+arcsine 5 interleave none: one 14/14 frac 1.00 m 1.60 mp3_64: one 14/14 frac 0.99 m 1.58
+arcsine 6 average none: one 14/14 frac 0.99 m 1.46 mp3_64: one 14/14 frac 0.94 m 1.41
+arcsine 6 majority none: one 14/14 frac 0.93 m 1.38 mp3_64: one 14/14 frac 0.92 m 1.36
+arcsine 6 minority none: one 14/14 frac 0.65 m 1.21 mp3_64: one 14/14 frac 0.60 m 1.20
+arcsine 6 interleave none: one 14/14 frac 0.92 m 1.38 mp3_64: one 14/14 frac 0.90 m 1.37
+innocent max/tau 0.7139671477844173 trials 5880000
+
+# null
+uniform 28500000 [0.015995122807017544, 0.0012152280701754386, 9.982456140350878e-05, 9.333333333333333e-06, 8.070175438596491e-07] [0.01732, 0.00154, 0.00019, 5e-05, 2e-05]
+arcsine 28500000 [0.016154736842105263, 0.0012073684210526317, 9.905263157894737e-05, 8.666666666666666e-06, 8.421052631578948e-07] [0.01742, 0.00158, 0.0002, 4e-05, 2e-05]
+unmarked max S/tau 0.380767328048084 190
+Counter({('bit flip', True): 3800, ('spread', True): 3800, ('swap segments', True): 950, ('splice from another container', True): 950, ('swap the two variants of a cell', True): 950, ('truncate', True): 950, ('edit header', True): 950})
+
+# layered
+AES-256-CBC ratio 1.00 [1.00, 1.00] ms per min 4.60 [1.66, 4.73] ent 7.9999 [7.9998, 7.9999] npcr 99.61 [99.61, 99.61] uaci 33.46 [33.45, 33.48] corr 0.0005 [0.0003, 0.0008] snr 
+AES-256-GCM ratio 1.00 [1.00, 1.00] ms per min 0.54 [0.16, 0.66] ent 7.9999 [7.9998, 7.9999] npcr 99.61 [99.61, 99.61] uaci 33.44 [33.44, 33.45] corr 0.0005 [0.0003, 0.0009] snr 
+layered ratio 4.01 [4.01, 4.02] ms per min 1260.79 [360.01, 1434.82] ent 8.0000 [8.0000, 8.0000] npcr 49.82 [49.81, 49.85] uaci 16.74 [16.73, 16.74] corr 0.0003 [0.0001, 0.0005] snr 79.4 [75.7, 82.2]
+16-bit key XOR ratio 1.00 [1.00, 1.00] ms per min 4.90 [2.10, 5.30] ent 7.9999 [7.9998, 7.9999] npcr 99.61 [99.61, 99.62] uaci 33.47 [33.46, 33.47] corr 0.0005 [0.0002, 0.0009] snr 
+{
+ "lyapunov_h0.001": [
+  0.3290004955816519,
+  -0.0005014026187874345,
+  -1.816115639469559,
+  -13.179050113555563
+ ],
+ "lyapunov_h0.0005": [
+  0.33121074319733235,
+  -0.00044573075337342704,
+  -1.8205010583508838,
+  -13.17693062034631
+ ],
+ "diverge_1": 91.83200000000001,
+ "bounds": [
+  18.989621340970817,
+  25.846415433267545,
+  46.33131514412094,
+  107.44801557838102
+ ],
+ "first_byte_mismatch_step": 2235,
+ "agree_after_40s": 0.037375
+}
+
+# sweeps
+n 42
+alpha 0.01 size 0.625 [0.470, 0.696] keyB/s 1058 snr 42.9 [42.1, 45.6] nmr -8.5 [-17.6, -2.5] pesq 4.63 [4.62, 4.64] noise_10: 39 1.79 mp3_32: 39 1.99 opus_16: 16 0.90 room: 42 3.06
+alpha 0.02 size 0.625 [0.476, 0.696] keyB/s 1058 snr 36.9 [36.1, 39.6] nmr -8.3 [-14.6, -2.4] pesq 4.61 [4.59, 4.62] noise_10: 42 2.63 mp3_32: 42 2.98 opus_16: 33 1.59 room: 42 3.50
+alpha 0.05 size 0.625 [0.477, 0.696] keyB/s 1058 snr 28.9 [28.2, 31.6] nmr -6.8 [-9.1, -1.4] pesq 4.50 [4.45, 4.54] noise_10: 42 3.49 mp3_32: 42 3.72 opus_16: 42 2.85 room: 42 1.48
+alpha 0.08 size 0.625 [0.477, 0.696] keyB/s 1058 snr 24.8 [24.1, 27.6] nmr -4.9 [-7.2, -0.7] pesq 4.40 [4.32, 4.47] noise_10: 42 3.73 mp3_32: 42 3.93 opus_16: 42 3.46 room: 42 2.11
+cells 8 size 0.606 [0.464, 0.667] keyB/s 265 snr 33.3 [32.6, 36.1] nmr -7.8 [-12.7, -2.3] pesq  noise_10: 42 1.92 mp3_32: 42 2.01 opus_16: 37 1.64 room: 42 1.69
+cells 16 size 0.614 [0.468, 0.679] keyB/s 529 snr 33.3 [32.6, 36.1] nmr -7.8 [-12.8, -2.3] pesq  noise_10: 42 2.49 mp3_32: 42 2.65 opus_16: 40 1.92 room: 42 2.42
+cells 64 size 0.642 [0.493, 0.734] keyB/s 2114 snr 33.3 [32.6, 36.1] nmr -7.8 [-12.7, -2.3] pesq  noise_10: 42 3.48 mp3_32: 42 3.89 opus_16: 40 2.20 room: 42 2.64
+cells 128 size 0.675 [0.527, 0.824] keyB/s 4227 snr 33.3 [32.6, 36.1] nmr -7.8 [-12.7, -2.3] pesq  noise_10: 42 3.85 mp3_32: 42 4.25 opus_16: 39 2.29 room: 42 2.79
+excerpt_mp3_32 1 traced 9 42 0.91 [0.81, 0.99] {'speech': '1/14', 'music': '7/15', 'environment': '1/13'}
+excerpt_mp3_32 2 traced 23 42 1.06 [0.86, 1.21] {'speech': '5/14', 'music': '13/15', 'environment': '5/13'}
+excerpt_mp3_32 3 traced 32 42 1.18 [1.01, 1.34] {'speech': '14/14', 'music': '13/15', 'environment': '5/13'}
+excerpt_mp3_32 5 traced 39 42 1.48 [1.35, 1.65] {'speech': '14/14', 'music': '15/15', 'environment': '10/13'}
+excerpt_mp3_32 8 traced 41 42 1.83 [1.72, 2.04] {'speech': '14/14', 'music': '15/15', 'environment': '12/13'}
+excerpt_mp3_32 12 traced 41 42 2.15 [2.06, 2.52] {'speech': '14/14', 'music': '15/15', 'environment': '12/13'}
+excerpt_mp3_32 20 traced 42 42 2.77 [2.57, 3.15] {'speech': '14/14', 'music': '15/15', 'environment': '13/13'}
+excerpt_none 1 traced 29 42 1.12 [1.00, 1.15] {'speech': '9/14', 'music': '11/15', 'environment': '9/13'}
+excerpt_none 2 traced 37 42 1.34 [1.20, 1.37] {'speech': '14/14', 'music': '13/15', 'environment': '10/13'}
+excerpt_none 3 traced 37 42 1.52 [1.37, 1.55] {'speech': '14/14', 'music': '13/15', 'environment': '10/13'}
+excerpt_none 5 traced 42 42 1.79 [1.72, 1.87] {'speech': '14/14', 'music': '15/15', 'environment': '13/13'}
+excerpt_none 8 traced 42 42 2.25 [2.15, 2.28] {'speech': '14/14', 'music': '15/15', 'environment': '13/13'}
+excerpt_none 12 traced 42 42 2.68 [2.62, 2.72] {'speech': '14/14', 'music': '15/15', 'environment': '13/13'}
+excerpt_none 20 traced 42 42 3.39 [3.33, 3.44] {'speech': '14/14', 'music': '15/15', 'environment': '13/13'}
+rho 0.02 size 0.554 [0.421, 0.626] keyB/s 1058 snr 34.4 [33.1, 36.8] nmr -8.7 [-16.0, -2.7] pesq  noise_10: 42 2.92 mp3_32: 42 3.03 opus_16: 33 1.80 room: 42 3.54
+rho 0.05 size 0.581 [0.443, 0.652] keyB/s 1058 snr 33.5 [32.7, 36.2] nmr -8.3 [-14.1, -2.5] pesq  noise_10: 42 3.10 mp3_32: 42 3.27 opus_16: 38 2.09 room: 42 3.61
+rho 0.1 size 0.625 [0.477, 0.696] keyB/s 1058 snr 33.3 [32.6, 36.1] nmr -7.8 [-12.7, -2.3] pesq  noise_10: 42 3.08 mp3_32: 42 3.36 opus_16: 40 2.14 room: 42 3.33
+rho 0.2 size 0.704 [0.526, 0.775] keyB/s 1058 snr 33.3 [32.4, 36.0] nmr -7.2 [-10.7, -2.0] pesq  noise_10: 42 3.10 mp3_32: 42 3.45 opus_16: 39 2.17 room: 42 1.65
+rho 0.4 size 0.771 [0.556, 0.880] keyB/s 1058 snr 33.3 [32.4, 35.9] nmr -6.7 [-9.9, -1.8] pesq  noise_10: 42 3.07 mp3_32: 42 3.50 opus_16: 40 2.26 room: 42 1.39
